@@ -1,0 +1,26 @@
+
+.card-img-top {
+    height: 220px !important;
+    object-fit: cover;   /* imagem adaptada */
+}
+.navbar{
+    background-color: darkorange;
+}
+.bi{
+    color: yellow;
+}
+#text{
+color: darkorange;
+}
+#btn{
+    color: yellow;
+    background-color: darkorange;
+    width: 300px;
+}
+#btn:hover{
+    color:darkorange;
+    background-color: darkblue;
+}
+#Servicos{
+    background-color: darkorange;
+}
